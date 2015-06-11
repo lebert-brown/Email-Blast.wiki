@@ -1,0 +1,2 @@
+Welcome to the Email-Blast wiki!
+This application is used to send an email out to all the customers in your database.If you have for example, a sale running,without going in and typing all the email addresses in manual for may be thousands of customers.All you do is open the application fill out the header, then type message in the body and hit submit.This will load all email addresses and send all the customers the message with a html template in the email.
